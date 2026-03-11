@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nerve Alpha Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="glow-bg"></div> <div class="main-wrapper">
+        <header class="header">
+            <h1 class="logo">nerve<span>.solutions</span></h1>
+        </header>
+
+        <div class="app-container">
+            <div class="pill-toggle-wrapper">
+                <div class="active-slider" id="activeSlider"></div>
+                <div class="toggle-option active" data-view="Bullish" data-index="0">Bullish</div>
+                <div class="toggle-option" data-view="Bearish" data-index="1">Bearish</div>
+                <div class="toggle-option" data-view="RangeBound" data-index="2">Rangebound</div>
+                <div class="toggle-option" data-view="Volatile" data-index="3">Volatile</div>
+            </div>
+
+            <div class="dropdown-wrapper">
+                <div class="custom-dropdown" id="dateDropdown">
+                    <div class="dropdown-label">
+                        <span class="label-hint"></span>
+                        <span id="selectedDateText">Select Date</span>
+                    </div>
+                    <span class="arrow">
+                        <svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </span>
+                </div>
+                <div class="dropdown-options" id="dropdownOptions"></div>
+            </div>
+
+            <div id="strategyContainer" class="strategy-list"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
